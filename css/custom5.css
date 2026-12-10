@@ -238,7 +238,6 @@ main[aria-role="main"] {
   color: #555;
 }
 
-.logo__cursor,
 .logo__mark {
   display: none !important;
 }
@@ -396,4 +395,53 @@ a:hover {
 html {
   scrollbar-color: #cfcfcf #f3f3f3;
   scrollbar-width: thin;
+}
+
+
+
+/* dark mode chat */
+
+/* Dark mode */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  scrollbar-color: #555 #232425;
+}
+
+html[data-theme="dark"] :is(
+  body, a,
+  .post-item a, .post-item a:hover,
+  .post-title, .post-title a,
+  .home-intro h1,
+  .posts h1, .list__title, .index-content h1,
+  .posts p a, .posts .terms a, .posts .taxonomy a
+) {
+  color: #e4e4e7;
+}
+
+html[data-theme="dark"] :is(
+  .logo__text,
+  .home-intro .subtitle,
+  .home-social a,
+  .post-info,
+  .post-content blockquote,
+  .footer, .footer a, .footer a:hover
+) {
+  color: #b5b5bf;
+}
+
+html[data-theme="dark"] .post-content blockquote {
+  border-color: #4e4e57;
+}
+
+html[data-theme="dark"]::-webkit-scrollbar-track {
+  background: #232425;
+}
+
+html[data-theme="dark"]::-webkit-scrollbar-thumb {
+  background: #555;
+}
+
+html[data-theme="dark"]::-webkit-scrollbar-thumb:hover {
+  background: #777;
 }
